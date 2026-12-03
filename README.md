@@ -22,8 +22,8 @@ Confirmed with Dr. Yalcin and TA Minoo that this is an Option 1 project (trainin
 - `Group17_DocumentSimplifier.ipynb`, run in Colab with a T4 GPU. Builds the data, fine-tunes the model, and applies it to a document. Still a work in progress — see the TODO list at the end of the notebook.
 - `Marielle_Evaluation.ipynb`, the evaluation side (see below). Saves every output to CSV so scoring and charts never need to re-run the model.
 
-## Evaluation (as of Dec 2)
-Checks whether fine-tuning actually helped: base Qwen vs our fine-tuned Qwen, same sentences, same prompt.
+## Marielle: Evaluation (as of Dec 2)
+Checks whether fine-tuning actually helped: base Qwen vs our fine-tuned Qwen, same sentences, same prompt. Lives in `Marielle_Evaluation.ipynb`.
 
 **What it tests:**
 - ASSET (359 sentences, ~10 human simplifications each): SARI + Flesch-Kincaid grade
