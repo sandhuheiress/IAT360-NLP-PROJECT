@@ -1,0 +1,3 @@
+model,test_sentences,SARI,average_grade_level,empty_outputs
+Base Qwen,359,45.34195781437087,8.83961473054547,0
+Trained baseline,359,40.29740067737364,7.606399169346177,0
