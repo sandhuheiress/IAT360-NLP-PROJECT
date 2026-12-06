@@ -4,3 +4,12 @@ data/*.pdf
 .ipynb_checkpoints/
 .DS_Store
 __pycache__/
+
+# Local training artifacts: share adapters separately via Drive
+qwen-simplifier-baseline-final/
+qwen-simplifier-baseline/
+qwen-simplifier-lora-smoke-test/
+qwen-simplifier-lora/
+.venv/
+.env
+.env.*
